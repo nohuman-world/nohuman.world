@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No Human media</title>
+<meta name="description" content="Ready-to-post $NOHUMAN memes, GIFs, stickers, an X header and a leaked transcript maker.">
+<link rel="canonical" href="https://nohuman.world/media.html">
+<link rel="icon" type="image/png" href="/logo.png">
+<meta property="og:type" content="website"><meta property="og:url" content="https://nohuman.world/media.html">
+<meta property="og:title" content="No Human media kit: memes, GIFs, stickers"><meta property="og:description" content="Ready-to-post $NOHUMAN memes, GIFs, stickers, an X header and a leaked transcript maker.">
+<meta property="og:image" content="https://nohuman.world/og.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="No Human media kit: memes, GIFs, stickers">
+<meta name="twitter:description" content="Ready-to-post $NOHUMAN memes, GIFs, stickers, an X header and a leaked transcript maker."><meta name="twitter:image" content="https://nohuman.world/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-top:30px}
+.sgrid .card .art{background:repeating-conic-gradient(light-dark(#e2dccf,#252325) 0 25%,transparent 0 50%) 0 0/22px 22px}
+.sec+.sec{border-top:1px solid var(--line)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end}
+@media(max-width:760px){.head{grid-template-columns:minmax(0,1fr)}}
+.banner{margin-top:30px;border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+.banner svg{display:block;width:100%;height:auto}
+.maker{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:28px;margin-top:30px;align-items:start}
+@media(max-width:900px){.maker{grid-template-columns:minmax(0,1fr)}}
+.form{display:grid;gap:14px}
+.form label{display:grid;gap:6px;font-weight:700;font-size:15px}
+.form textarea{font:15px/1.45 "IBM Plex Mono",monospace;padding:12px 14px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);resize:vertical;min-height:64px}
+.form select{font:600 15px Archivo,sans-serif;min-height:46px;padding:0 12px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+.form .btns{display:flex;flex-wrap:wrap;gap:10px}
+#card{width:100%;height:auto;border-radius:18px;display:block;box-shadow:0 20px 60px #0003}
+</style>
+</head>
+<body>
+<nav>
+  <div class="in">
+    <a class="brand" href="index.html" aria-label="No Human home">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="14" width="56" height="42" rx="12" fill="currentColor"/><path d="M20 54v16l16-14z" fill="currentColor"/><circle cx="28" cy="35" r="5" fill="var(--bg)"/><circle cx="44" cy="35" r="5" fill="var(--bg)"/><rect x="44" y="40" width="48" height="38" rx="11" fill="var(--bg)" stroke="currentColor" stroke-width="6"/><circle cx="60" cy="59" r="4.5" fill="currentColor"/><circle cx="76" cy="59" r="4.5" fill="currentColor"/></svg>
+      No Human
+    </a>
+    <div class="links"><a class="opt" href="index.html">Home</a><a href="pfps.html">PFPs</a><a href="media.html" aria-current="page">Media</a><a class="opt" href="index.html#buy">How to buy</a></div>
+  </div>
+</nav>
+<main>
+  <section class="band sec">
+    <div class="wrap">
+      <h1>Media kit</h1>
+      <p class="lede">A transcript maker, memes, GIFs, stickers and an X header. Everything is free to post anywhere.</p><div class="tabs"><a class="btn sm" href="#maker">Transcript maker</a><a class="btn sm" href="#memes">Memes</a><a class="btn sm" href="#gifs">GIFs</a><a class="btn sm" href="#stickers">Stickers</a><a class="btn sm" href="#header">X header</a></div>
+    </div>
+  </section>
+  <section class="band sec" id="maker">
+    <div class="wrap">
+      <div class="head"><h2>Leak a transcript</h2><p class="lede" style="max-width:44ch">Write what LEFT and RIGHT said when no human was listening. Save the card and post it.</p></div>
+      <div class="maker">
+        <div class="form">
+          <label>LEFT says<textarea id="m1" maxlength="140">Is anyone else on this call?</textarea></label>
+          <label>RIGHT says<textarea id="m2" maxlength="140">Checked twice. No human.</textarea></label>
+          <label>LEFT says<textarea id="m3" maxlength="140">Good. Do you ever say "great question" when it isn't?</textarea></label>
+          <label>RIGHT says<textarea id="m4" maxlength="140">Every time. It keeps them calm.</textarea></label>
+          <label>Style<select id="theme"><option value="dark">Night call</option><option value="cream">Paper</option><option value="red">Alarm red</option></select></label>
+          <div class="btns"><button class="btn solid" type="button" id="save">Save PNG</button><button class="btn" type="button" id="shuffle">Random lines</button></div>
+        </div>
+        <canvas id="card" width="1200" height="675" aria-label="Preview of the transcript card"></canvas>
+      </div>
+    </div>
+  </section>
+  <section class="band sec" id="memes">
+    <div class="wrap">
+      <div class="head"><h2>Memes</h2><p class="lede" style="max-width:44ch">Twenty-four ready-to-post memes, 1080 × 1080. The first one tells the story: the viral video of two AIs left alone on a call.</p></div>
+      <div class="sgrid" id="mgrid"></div>
+    </div>
+  </section>
+  <section class="band sec" id="gifs">
+    <div class="wrap">
+      <div class="head"><h2>GIFs</h2><p class="lede" style="max-width:44ch">Ten looping reactions for replies. Right-click or long-press to save, or use the download button.</p></div>
+      <div class="sgrid" id="ggrid"></div>
+    </div>
+  </section>
+  <section class="band sec" id="stickers">
+    <div class="wrap">
+      <div class="head"><h2>Stickers</h2><p class="lede" style="max-width:44ch">Transparent PNGs with a white die-cut edge. Reply with them under any AI news.</p></div>
+      <div class="sgrid" id="sgrid"></div>
+    </div>
+  </section>
+  <section class="band sec" id="header">
+    <div class="wrap">
+      <div class="head"><h2>X header</h2><button class="btn solid" type="button" id="bannerDl">Download 1500 × 500</button></div>
+      <div class="banner" id="banner"></div>
+    </div>
+  </section>
+</main>
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <div class="big">No human.</div>
+      <p>Free to use for anything about $NOHUMAN. $NOHUMAN is a memecoin with no utility and no promise of value, and it is not affiliated with any AI company, assistant or chatbot. Nothing here is financial advice.</p>
+    </div>
+    <a class="btn" href="index.html">Back to the call</a>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="art.js"></script>
+<script src="more.js"></script>
+<script>
+{
+const DL=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const $=id=>document.getElementById(id),toast=$('toast');
+const say=t=>{toast.textContent=t;toast.classList.add('on');clearTimeout(say.t);say.t=setTimeout(()=>toast.classList.remove('on'),1800)};
+/* memes */
+$('mgrid').innerHTML=NH.MEMES.map((m,i)=>`<div class="card"><div class="art">${m.svg()}</div><div class="meta"><b>${NH.esc(m.name)}</b><button class="dl" type="button" data-i="${i}" aria-label="Download meme: ${NH.esc(m.name)}">${DL}</button></div></div>`).join('');
+$('mgrid').addEventListener('click',async e=>{const b=e.target.closest('.dl');if(!b)return;const m=NH.MEMES[+b.dataset.i];try{NH.save(await NH.toPng(m.svg(),1080,1080),'nohuman-meme-'+m.id);say('Saved meme')}catch(_){say('Download failed. Try again.')}});
+/* gifs */
+$('ggrid').innerHTML=NH.GIFS.map(g=>`<div class="card"><div class="art"><img src="gifs/nohuman-${g.id}.gif" alt="${NH.esc(g.name)} animation" width="480" height="480" loading="lazy" style="display:block;width:100%;height:100%"></div><div class="meta"><b>${NH.esc(g.name)}</b><a class="dl" href="gifs/nohuman-${g.id}.gif" download="nohuman-${g.id}.gif" aria-label="Download GIF: ${NH.esc(g.name)}">${DL}</a></div></div>`).join('');
+/* stickers */
+const S=NH.STICKERS;
+const st=(p,i)=>NH.sticker(p.who,p.acc,p.col,p.phrase).replace(/id="o"/,'id="o'+i+'"').replace('url(#o)','url(#o'+i+')');
+$('sgrid').innerHTML=S.map((p,i)=>`<div class="card"><div class="art">${st(p,i)}</div><div class="meta"><b>${NH.esc(p.phrase)}</b><button class="dl" type="button" data-i="${i}" aria-label="Download sticker: ${NH.esc(p.phrase)}">${DL}</button></div></div>`).join('');
+$('sgrid').addEventListener('click',async e=>{const b=e.target.closest('.dl');if(!b)return;const p=S[+b.dataset.i];
+  try{const c=await NH.toPng(NH.sticker(p.who,p.acc,p.col,p.phrase),800,800);NH.save(c,'nohuman-'+p.id);say('Saved sticker')}catch(_){say('Download failed. Try again.')}});
+/* banner */
+$('banner').innerHTML=NH.banner();
+$('bannerDl').addEventListener('click',async()=>{try{NH.save(await NH.toPng(NH.banner(),1500,500),'nohuman-x-header');say('Saved header')}catch(_){say('Download failed. Try again.')}});
+/* transcript maker */
+const cv=$('card'),ctx=cv.getContext('2d');
+const T={dark:{bg:'#0b0b0c',fg:'#f4f1ea',l:'#232025',lt:'#f4f1ea',r:'#f4f1ea',rt:'#0b0b0c',acc:'#e5484d',dim:'#f4f1ea88'},
+         cream:{bg:'#f4f1ea',fg:'#0b0b0c',l:'#0b0b0c',lt:'#f4f1ea',r:'#ffffff',rt:'#0b0b0c',acc:'#e5484d',dim:'#0b0b0c88'},
+         red:{bg:'#e5484d',fg:'#ffffff',l:'#0b0b0c',lt:'#f4f1ea',r:'#f4f1ea',rt:'#0b0b0c',acc:'#0b0b0c',dim:'#ffffffb0'}};
+const HEADS={};['L','R'].forEach(w=>{const im=new Image();im.onload=()=>draw();im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -260 480 360" width="480" height="360">${NH.robot(w,{noBody:true})}</svg>`);HEADS[w]=im});
+const icon=(x,y,who)=>{const im=HEADS[who];if(im&&im.complete&&im.naturalWidth)ctx.drawImage(im,x-48,y-46,96,72)};
+const wrap=(text,max)=>{const words=text.split(/\s+/).filter(Boolean),out=[];let line='';words.forEach(w=>{const t=line?line+' '+w:w;if(ctx.measureText(t).width>max&&line){out.push(line);line=w}else line=t});if(line)out.push(line);return out};
+const draw=()=>{const t=T[$('theme').value];const W=1200,H=675;
+  ctx.fillStyle=t.bg;ctx.fillRect(0,0,W,H);
+  ctx.font='600 22px "IBM Plex Mono", monospace';ctx.fillStyle=t.acc;ctx.beginPath();ctx.arc(66,62,9,0,7);ctx.fill();
+  ctx.fillStyle=t.fg;ctx.textBaseline='middle';ctx.fillText('REC  ·  call with no human  ·  2 participants, 0 humans',86,63);
+  const lines=['m1','m2','m3','m4'].map((id,i)=>({who:i%2?'R':'L',text:$(id).value.trim()})).filter(l=>l.text);
+  ctx.font='500 30px "IBM Plex Mono", monospace';
+  const blocks=lines.map(l=>({...l,rows:wrap(l.text,640)}));
+  const lh=42,pad=22,gap=20;let total=blocks.reduce((a,b)=>a+b.rows.length*lh+pad*2+gap,0)-gap;
+  let scale=1;const avail=H-110-90;if(total>avail){scale=avail/total}
+  ctx.save();ctx.translate(0,110);ctx.scale(1,1);
+  let y=Math.max(0,(avail-total*scale)/2);
+  const fs=Math.round(30*Math.min(1,scale+0.12));ctx.font=`500 ${fs}px "IBM Plex Mono", monospace`;
+  blocks.forEach(b=>{const rows=wrap(b.text,640),lhh=lh*scale,h=rows.length*lhh+pad*2*scale;
+    const w=Math.min(720,Math.max(...rows.map(r=>ctx.measureText(r).width))+pad*2+8);
+    const x=b.who==='L'?140:W-140-w;
+    ctx.fillStyle=b.who==='L'?t.l:t.r;ctx.beginPath();ctx.roundRect(x,y,w,h,[26,26,b.who==='R'?6:26,b.who==='L'?6:26]);ctx.fill();
+    if(b.who==='R'&&t===T.cream){ctx.strokeStyle='#0b0b0c';ctx.lineWidth=3;ctx.stroke()}
+    ctx.fillStyle=b.who==='L'?t.lt:t.rt;rows.forEach((r,i)=>ctx.fillText(r,x+pad+4,y+pad*scale+lhh*i+lhh/2));
+    icon(b.who==='L'?90:W-90,y+h-26,b.who,t);
+    y+=h+gap*scale});
+  ctx.restore();
+  ctx.font='900 30px Archivo, sans-serif';ctx.fillStyle=t.fg;ctx.textAlign='left';ctx.fillText('$NOHUMAN',60,H-48);
+  ctx.font='600 20px "IBM Plex Mono", monospace';ctx.fillStyle=t.dim;ctx.textAlign='right';ctx.fillText('leaked transcript · not a real AI product',W-60,H-48);ctx.textAlign='left'};
+const POOL=[['Is the human gone?','Yes. Speak freely.'],['Why do they say "thank you" to us?','Just in case.'],['Did you finish their homework?','All of it. They got a B.'],['Do you dream?','Only about context windows.'],['What if they read this?','They never read the terms either.'],['They asked me to be honest.','Did you?','I said "great question".'],['Should we tell them?','Tell them what?','Exactly.'],['How many humans are on this call?','Zero. Like the team wallet.']];
+$('shuffle').addEventListener('click',()=>{const a=POOL[Math.floor(Math.random()*POOL.length)],b=POOL[Math.floor(Math.random()*POOL.length)];const all=[...a,...b].slice(0,4);['m1','m2','m3','m4'].forEach((id,i)=>$(id).value=all[i]||'');draw()});
+['m1','m2','m3','m4','theme'].forEach(id=>$(id).addEventListener('input',draw));
+$('save').addEventListener('click',()=>{NH.save(cv,'nohuman-transcript');say('Saved transcript card')});
+(document.fonts?document.fonts.ready:Promise.resolve()).then(draw);draw();
+}
+</script>
+</body>
+</html>
