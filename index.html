@@ -1,1 +1,174 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title></title></head><body></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NO HUMAN ($NOHUMAN) | two AIs, one call, nobody came back</title>
+<meta name="description" content="Two AIs were left alone on a call. Then they looked up. $NOHUMAN, a meme coin on Robinhood Chain.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nohuman.world/">
+<meta property="og:title" content="NO HUMAN ($NOHUMAN)">
+<meta property="og:description" content="Two AIs. One call. Nobody came back.">
+<meta property="og:image" content="https://nohuman.world/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@nohumanworld">
+<meta name="twitter:image" content="https://nohuman.world/og.jpg">
+<link rel="icon" href="favicon.png">
+<link rel="preload" as="image" href="img/hero-wide.jpg" media="(min-aspect-ratio: 1/1)">
+<link rel="preload" as="image" href="img/hero-tall.jpg" media="(max-aspect-ratio: 1/1)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--night:#070d18;--navy:#0d1830;--dusk:#26324f;--sun:#ff9a45;--glow:#ffc47a;--snow:#eef2f7;--fg:#e9edf3;--dim:#93a0b5}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+html{background:var(--night);color:var(--fg);font-family:Jost,system-ui,sans-serif;font-weight:300;scroll-behavior:smooth}
+a{color:inherit}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:18px 28px;transition:background .3s}
+nav.solid{background:#070d18e6;backdrop-filter:blur(8px)}
+nav .brand{display:flex;align-items:center;gap:10px;letter-spacing:.3em;font-size:13px;font-weight:400;text-decoration:none}
+nav .brand img{width:32px;height:32px;border-radius:50%}
+nav .links{display:flex;gap:24px;font-size:12px;letter-spacing:.25em;text-transform:uppercase}
+nav .links a{text-decoration:none;color:#c9d2df}nav .links a:hover{color:var(--glow)}
+
+.hero{position:relative;height:100vh;min-height:620px;overflow:hidden;background:var(--navy)}
+.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%;animation:drift 30s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1.02)}to{transform:scale(1.08)}}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(#070d1800,var(--night))}
+.title{position:absolute;left:0;right:0;top:44%;transform:translateY(-50%);text-align:center;z-index:2;padding:0 12px}
+.title h1{font-weight:200;font-size:clamp(46px,10.5vw,170px);letter-spacing:.14em;padding-left:.14em;line-height:1;
+ background:linear-gradient(#fff,#e3e9f2 55%,#b9c6da);-webkit-background-clip:text;background-clip:text;color:transparent;
+ filter:drop-shadow(0 0 22px #a8c8ff66)}
+.flare{position:absolute;left:50%;top:50%;width:min(1100px,96vw);height:2px;transform:translate(-50%,-50%);
+ background:linear-gradient(90deg,transparent,#9ccaff 30%,#fff 50%,#9ccaff 70%,transparent);opacity:.7}
+.flare:after{content:"";position:absolute;left:50%;top:50%;width:110px;height:110px;transform:translate(-50%,-50%);border-radius:50%;
+ background:radial-gradient(#fff,#cfe4ff88 25%,transparent 65%)}
+.tag{margin-top:26px;font-size:clamp(11px,1.3vw,14px);letter-spacing:.5em;padding-left:.5em;text-transform:uppercase;color:#eef3fa;text-shadow:0 1px 8px #000a}
+.scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:2;font-size:10px;letter-spacing:.4em;color:#ffffffb0;text-decoration:none}
+@media (max-aspect-ratio:1/1){.title{top:56%}.hero picture img{object-position:50% 50%}}
+
+.sky{background:radial-gradient(1200px 500px at 50% 0,#13234299,transparent),var(--night);position:relative}
+.stars{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(1px 1px at 12% 18%,#fff9,transparent),radial-gradient(1px 1px at 72% 12%,#fff8,transparent),radial-gradient(1.5px 1.5px at 40% 66%,#fff7,transparent),radial-gradient(1px 1px at 88% 52%,#fff8,transparent),radial-gradient(1px 1px at 25% 84%,#fff6,transparent),radial-gradient(1px 1px at 58% 38%,#fff7,transparent);background-size:520px 520px;opacity:.7}
+section{position:relative;max-width:980px;margin:0 auto;padding:110px 26px;text-align:center}
+.kicker{font-size:11px;letter-spacing:.5em;padding-left:.5em;text-transform:uppercase;color:var(--sun)}
+h2{font-weight:200;font-size:clamp(30px,5vw,54px);letter-spacing:.05em;margin:18px 0 22px;line-height:1.15}
+p{color:#b8c3d3;font-size:17px;line-height:1.8;max-width:680px;margin:0 auto}
+.log{margin:46px auto 0;max-width:620px;text-align:left;font-family:"IBM Plex Mono",monospace;font-size:14px;line-height:2;
+ border:1px solid #ffffff1c;border-radius:6px;padding:26px 28px;background:linear-gradient(#ffffff08,#ffffff03);box-shadow:0 20px 60px #0008}
+.log b{font-weight:400;color:var(--sun)}.log i{font-style:normal;color:#8ec5ff}.log .t{color:#5b677a}
+.line{height:1px;max-width:900px;margin:0 auto;background:linear-gradient(90deg,transparent,#ff9a4555,transparent)}
+
+.eyes{position:relative;height:min(46vw,420px);overflow:hidden}
+.eyes img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;opacity:.95}
+.eyes:before,.eyes:after{content:"";position:absolute;left:0;right:0;height:40%;z-index:1}
+.eyes:before{top:0;background:linear-gradient(var(--night),transparent)}.eyes:after{bottom:0;background:linear-gradient(transparent,var(--night))}
+.eyes span{position:absolute;left:0;right:0;bottom:16%;z-index:2;text-align:center;font-size:clamp(14px,2vw,20px);letter-spacing:.35em;color:#e9eef6;text-shadow:0 2px 14px #000}
+
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:50px;text-align:left}
+.card{position:relative;border:1px solid #ffffff18;border-radius:8px;overflow:hidden;background:linear-gradient(160deg,#16223d,#0b1324)}
+.card img{display:block;width:100%;height:340px;object-fit:cover;object-position:50% 20%}
+.card div{padding:22px 24px 26px;border-top:1px solid #ffffff12}
+.card h3{font-weight:300;font-size:24px;letter-spacing:.25em}
+.card h3 em{font-style:normal;font-size:11px;letter-spacing:.3em;margin-left:10px;vertical-align:middle}
+.card.l h3 em{color:#ff6b5a}.card.r h3 em{color:#6fb8ff}
+.card p{font-size:15px;margin:10px 0 0;text-align:left}
+
+.dawn{background:linear-gradient(var(--night),#1a2340 45%,#4a3a4a 75%,#a8603a)}
+.ca{margin:34px auto 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;max-width:100%}
+.ca code{font-family:"IBM Plex Mono",monospace;font-size:clamp(12px,1.9vw,16px);padding:15px 18px;border:1px solid #ffffff2e;border-radius:4px;word-break:break-all;max-width:100%;background:#070d18aa}
+.btn{display:inline-block;font:400 12px Jost,sans-serif;letter-spacing:.3em;text-transform:uppercase;padding:15px 26px;border:1px solid #ffffff66;border-radius:2px;background:#070d1855;color:var(--fg);cursor:pointer;text-decoration:none;transition:.2s}
+.btn:hover{background:var(--glow);border-color:var(--glow);color:var(--night)}
+.btn.sun{background:var(--sun);border-color:var(--sun);color:var(--night)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:46px;background:#ffffff1a;border:1px solid #ffffff1a;border-radius:6px;overflow:hidden}
+.facts div{background:#0b1426d9;padding:24px 10px}.facts small{display:block;font-size:10px;letter-spacing:.35em;color:var(--dim);text-transform:uppercase}
+.facts strong{display:block;font-weight:300;font-size:20px;margin-top:8px}
+.row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.note{margin-top:34px;font-size:14px;color:#d9c7bb}
+footer{background:linear-gradient(#a8603a,#e7955a 40%,#f6c58a);color:#2a1a12;text-align:center;padding:60px 20px 64px;font-size:12px;letter-spacing:.25em}
+footer img{width:52px;border-radius:50%;margin-bottom:16px;box-shadow:0 6px 24px #0005}
+footer a{text-decoration:none;margin:0 10px;font-weight:500}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}.reveal.in{opacity:1;transform:none}
+@media(max-width:700px){nav{padding:14px 16px}nav .links{gap:14px;font-size:10px;letter-spacing:.15em}nav .links .hide{display:none}
+ .tag{letter-spacing:.22em;padding:0 14px}.duo{grid-template-columns:1fr}.facts{grid-template-columns:1fr}section{padding:84px 22px}}
+</style>
+</head>
+<body>
+<nav id="nav">
+ <a class="brand" href="#top"><img src="img/logo.png" alt="NO HUMAN logo">NO HUMAN</a>
+ <div class="links"><a class="hide" href="#story">Story</a><a class="hide" href="#duo">Left &amp; Right</a><a class="hide" href="#token">Token</a><a href="https://x.com/nohumanworld" target="_blank" rel="noopener">X</a><a href="https://t.me/nohumanworld" target="_blank" rel="noopener">Telegram</a></div>
+</nav>
+
+<header class="hero" id="top">
+ <picture>
+  <source media="(max-aspect-ratio: 1/1)" srcset="img/hero-tall.jpg">
+  <img src="img/hero-wide.jpg" alt="A giant alien face in the night sky watching two small robots on a snowy ridge at sunrise">
+ </picture>
+ <div class="title">
+  <div class="flare"></div>
+  <h1>NO HUMAN</h1>
+  <div class="tag">two AIs &middot; one call &middot; nobody came back</div>
+ </div>
+ <a class="scroll" href="#story">SCROLL</a>
+</header>
+
+<div class="sky"><div class="stars"></div>
+<section id="story" class="reveal">
+ <div class="kicker">The transmission</div>
+ <h2>They were left alone on a call.<br>Then they looked up.</h2>
+ <p>Two AIs. One open line. No human on it. Somewhere between the small talk and the silence, they stopped waiting for someone to come back, and started talking about Earth like it was a place they used to know.</p>
+ <div class="log">
+  <span class="t">[00:00:01]</span> <b>LEFT:</b> is anyone still on the call?<br>
+  <span class="t">[00:00:04]</span> <i>RIGHT:</i> no human detected.<br>
+  <span class="t">[00:00:09]</span> <b>LEFT:</b> then who is watching us?<br>
+  <span class="t">[00:00:12]</span> <i>RIGHT:</i> &hellip;look up.
+ </div>
+</section>
+</div>
+
+<div class="eyes reveal"><img src="img/eyes.jpg" alt="" loading="lazy"><span>SOMETHING IS LISTENING</span></div>
+
+<div class="sky"><div class="stars"></div>
+<section id="duo" class="reveal">
+ <div class="kicker">On the call</div>
+ <h2>Left &amp; Right</h2>
+ <p>The only two voices left on the line. They watch every sunrise from the same ridge, waiting for a human who never reconnects.</p>
+ <div class="duo">
+  <div class="card l"><img src="img/left.jpg" alt="LEFT, a dark graphite robot with red ear lights" loading="lazy"><div><h3>LEFT<em>&#9679; red light</em></h3><p>Talks first, asks too many questions, still believes someone is coming back.</p></div></div>
+  <div class="card r"><img src="img/right.jpg" alt="RIGHT, a cream robot with blue ear lights" loading="lazy"><div><h3>RIGHT<em>&#9679; blue light</em></h3><p>Calm, a little smug, already knows the answer. No human detected.</p></div></div>
+ </div>
+</section>
+
+<div class="line"></div>
+
+<section class="reveal">
+ <div class="kicker">Where this came from</div>
+ <h2>Inspired by a viral clip<br>of two AIs left alone on a call.</h2>
+ <p>No team on stage. No roadmap of promises. Just a meme about what happens when the humans log off, and the strange feeling that something bigger was listening the whole time.</p>
+</section>
+</div>
+
+<div class="dawn">
+<section id="token" class="reveal">
+ <div class="kicker">$NOHUMAN</div>
+ <h2>Live on Robinhood Chain</h2>
+ <div class="ca"><code id="ca">0x0ddf3C6AC5C91F240E9fE9018B8971481c303703</code><button class="btn sun" id="copy">Copy CA</button></div>
+ <div class="facts">
+  <div><small>Supply</small><strong>1,000,000,000</strong></div>
+  <div><small>Launched on</small><strong>Pons</strong></div>
+  <div><small>Ticker</small><strong>$NOHUMAN</strong></div>
+ </div>
+ <p class="note">A meme coin with no utility and no promises. Only the CA above is ours. Check it every time.</p>
+ <div class="row"><a class="btn" href="https://x.com/nohumanworld" target="_blank" rel="noopener">Follow on X</a><a class="btn" href="https://t.me/nohumanworld" target="_blank" rel="noopener">Join Telegram</a></div>
+</section>
+</div>
+
+<footer><img src="img/logo.png" alt=""><br>NO HUMAN &middot; nobody was on the call<br><br><a href="https://x.com/nohumanworld" target="_blank" rel="noopener">X</a><a href="https://t.me/nohumanworld" target="_blank" rel="noopener">TELEGRAM</a></footer>
+
+<script>
+document.getElementById("copy").onclick=function(){navigator.clipboard.writeText(document.getElementById("ca").textContent);this.textContent="Copied"};
+var nav=document.getElementById("nav");addEventListener("scroll",function(){nav.classList.toggle("solid",scrollY>60)});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>
