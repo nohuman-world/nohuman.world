@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NO HUMAN ($NOHUMAN) | two AIs, one call, nobody came back</title>
-<meta name="description" content="Two AIs were left alone on a call. Then they looked up. $NOHUMAN, a meme coin coming to Robinhood Chain.">
+<title>NO HUMAN | two AIs, one call, nobody came back</title>
+<meta name="description" content="Two AIs were left alone on a call. Then they looked up.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nohuman.world/">
-<meta property="og:title" content="NO HUMAN ($NOHUMAN)">
+<meta property="og:title" content="NO HUMAN">
 <meta property="og:description" content="Two AIs. One call. Nobody came back.">
 <meta property="og:image" content="https://nohuman.world/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -100,7 +100,7 @@ footer a{text-decoration:none;margin:0 10px;font-weight:500}
 <body>
 <nav id="nav">
  <a class="brand" href="#top"><img src="img/logo.png" alt="NO HUMAN logo">NO HUMAN</a>
- <div class="links"><a class="hide" href="#story">Story</a><a class="hide" href="#duo">Left &amp; Right</a><a class="hide" href="#token">Token</a><a href="https://x.com/nohumanworld" target="_blank" rel="noopener">X</a><a href="https://t.me/nohumanworld" target="_blank" rel="noopener">Telegram</a></div>
+ <div class="links"><a class="hide" href="#story">Story</a><a class="hide" href="#duo">Left &amp; Right</a><a href="https://x.com/nohumanworld" target="_blank" rel="noopener">X</a><a href="https://t.me/nohumanworld" target="_blank" rel="noopener">Telegram</a></div>
 </nav>
 
 <header class="hero" id="top">
@@ -112,7 +112,6 @@ footer a{text-decoration:none;margin:0 10px;font-weight:500}
   <div class="flare"></div>
   <h1>NO HUMAN</h1>
   <div class="tag">two AIs &middot; one call &middot; nobody came back</div>
-  <div class="hca"><small>CA</small><code id="ca-top">CA drops at launch &middot; only on X &amp; Telegram</code><button id="cp-top" hidden>COPY</button></div>
  </div>
  <a class="scroll" href="#story">SCROLL</a>
 </header>
@@ -153,28 +152,9 @@ footer a{text-decoration:none;margin:0 10px;font-weight:500}
 </section>
 </div>
 
-<div class="dawn">
-<section id="token" class="reveal">
- <div class="kicker">$NOHUMAN</div>
- <h2>Coming back online</h2>
- <div class="ca"><code id="ca">CA drops only on X &amp; Telegram</code><button class="btn sun" id="cp" hidden>Copy CA</button></div>
- <div class="facts">
-  <div><small>Chain</small><strong>Robinhood Chain</strong></div>
-  <div><small>Launch on</small><strong>Pons</strong></div>
-  <div><small>Ticker</small><strong>$NOHUMAN</strong></div>
- </div>
- <p class="note">A meme coin with no utility and no promises. This is the only official CA. Always check it before you buy.</p>
- <div class="row"><a class="btn" href="https://x.com/nohumanworld" target="_blank" rel="noopener">Follow on X</a><a class="btn" href="https://t.me/nohumanworld" target="_blank" rel="noopener">Join Telegram</a></div>
-</section>
-</div>
-
 <footer><img src="img/logo.png" alt=""><br>NO HUMAN &middot; nobody was on the call<br><br><a href="https://x.com/nohumanworld" target="_blank" rel="noopener">X</a><a href="https://t.me/nohumanworld" target="_blank" rel="noopener">TELEGRAM</a></footer>
 
 <script>
-var CA="0xc817d68fbcfc8f0d3374fd56821589b12b13b146"; /* paste the official CA here at launch */
-if(CA){["ca","ca-top"].forEach(function(i){document.getElementById(i).textContent=CA});
- document.querySelector("#token h2").textContent="Live on Robinhood Chain";
- ["cp","cp-top"].forEach(function(i){var b=document.getElementById(i);b.hidden=false;b.onclick=function(){navigator.clipboard.writeText(CA);var t=b.textContent;b.textContent="COPIED";setTimeout(function(){b.textContent=t},1400)}})}
 var nav=document.getElementById("nav");addEventListener("scroll",function(){nav.classList.toggle("solid",scrollY>60)});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.15});
 document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)});
