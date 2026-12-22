@@ -44,6 +44,11 @@ nav .links a{text-decoration:none;color:#c9d2df}nav .links a:hover{color:var(--g
 .flare:after{content:"";position:absolute;left:50%;top:50%;width:110px;height:110px;transform:translate(-50%,-50%);border-radius:50%;
  background:radial-gradient(#fff,#cfe4ff88 25%,transparent 65%)}
 .tag{margin-top:26px;font-size:clamp(11px,1.3vw,14px);letter-spacing:.5em;padding-left:.5em;text-transform:uppercase;color:#eef3fa;text-shadow:0 1px 8px #000a}
+.hca{margin:30px auto 0;display:inline-flex;align-items:stretch;max-width:min(760px,94vw);border:1px solid #ffffff40;border-radius:6px;overflow:hidden;background:#070d18c4;backdrop-filter:blur(6px);box-shadow:0 10px 40px #0009}
+.hca small{display:flex;align-items:center;padding:0 14px;font-size:10px;letter-spacing:.35em;background:var(--sun);color:var(--night);font-weight:500}
+.hca code{font-family:"IBM Plex Mono",monospace;font-size:clamp(11px,1.6vw,15px);padding:13px 16px;color:#fff;word-break:break-all;text-align:left}
+.hca button,.cpy{font:500 11px Jost,sans-serif;letter-spacing:.25em;border:0;border-left:1px solid #ffffff30;background:#ffffff14;color:#fff;padding:0 16px;cursor:pointer}
+.hca button:hover{background:var(--glow);color:var(--night)}.hca button[hidden]{display:none}
 .scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:2;font-size:10px;letter-spacing:.4em;color:#ffffffb0;text-decoration:none}
 @media (max-aspect-ratio:1/1){.title{top:56%}.hero picture img{object-position:50% 50%}}
 
@@ -107,6 +112,7 @@ footer a{text-decoration:none;margin:0 10px;font-weight:500}
   <div class="flare"></div>
   <h1>NO HUMAN</h1>
   <div class="tag">two AIs &middot; one call &middot; nobody came back</div>
+  <div class="hca"><small>CA</small><code id="ca-top">CA drops at launch &middot; only on X &amp; Telegram</code><button id="cp-top" hidden>COPY</button></div>
  </div>
  <a class="scroll" href="#story">SCROLL</a>
 </header>
@@ -151,7 +157,7 @@ footer a{text-decoration:none;margin:0 10px;font-weight:500}
 <section id="token" class="reveal">
  <div class="kicker">$NOHUMAN</div>
  <h2>Coming back online</h2>
- <div class="ca"><code id="ca">CA drops only on X &amp; Telegram</code></div>
+ <div class="ca"><code id="ca">CA drops only on X &amp; Telegram</code><button class="btn sun" id="cp" hidden>Copy CA</button></div>
  <div class="facts">
   <div><small>Chain</small><strong>Robinhood Chain</strong></div>
   <div><small>Launch on</small><strong>Pons</strong></div>
@@ -165,6 +171,10 @@ footer a{text-decoration:none;margin:0 10px;font-weight:500}
 <footer><img src="img/logo.png" alt=""><br>NO HUMAN &middot; nobody was on the call<br><br><a href="https://x.com/nohumanworld" target="_blank" rel="noopener">X</a><a href="https://t.me/nohumanworld" target="_blank" rel="noopener">TELEGRAM</a></footer>
 
 <script>
+var CA=""; /* paste the official CA here at launch */
+if(CA){["ca","ca-top"].forEach(function(i){document.getElementById(i).textContent=CA});
+ document.querySelector("#token h2").textContent="Live on Robinhood Chain";
+ ["cp","cp-top"].forEach(function(i){var b=document.getElementById(i);b.hidden=false;b.onclick=function(){navigator.clipboard.writeText(CA);var t=b.textContent;b.textContent="COPIED";setTimeout(function(){b.textContent=t},1400)}})}
 var nav=document.getElementById("nav");addEventListener("scroll",function(){nav.classList.toggle("solid",scrollY>60)});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.15});
 document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)});
